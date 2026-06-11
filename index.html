@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meridian — The Unified Intelligence Cloud</title>
+  <meta name="description" content="Meridian is the unified intelligence cloud — one platform for compute, data, and AI, built by the companies that built the internet." />
+  <meta property="og:title" content="Meridian — The Unified Intelligence Cloud" />
+  <meta property="og:description" content="One platform for compute, data, and AI. Built in the open, run at planet scale." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237c8cfb'/%3E%3Cstop offset='1' stop-color='%2367e8f9'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='5' fill='url(%23g)'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true">
+    <div class="aurora__blob aurora__blob--1"></div>
+    <div class="aurora__blob aurora__blob--2"></div>
+    <div class="aurora__blob aurora__blob--3"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__logo" href="#top" aria-label="Meridian home">
+        <svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="logo-g" x1="0" y1="0" x2="32" y2="32">
+              <stop offset="0" stop-color="#7c8cfb"/><stop offset="1" stop-color="#67e8f9"/>
+            </linearGradient>
+          </defs>
+          <circle cx="16" cy="16" r="13" stroke="url(#logo-g)" stroke-width="2.5"/>
+          <circle cx="16" cy="16" r="5" fill="url(#logo-g)"/>
+        </svg>
+        <span>Meridian</span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="#platform">Platform</a>
+        <a href="#product">Product</a>
+        <a href="#customers">Customers</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#docs-cta">Docs</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="#pricing">Sign in</a>
+        <a class="btn btn--primary" href="#cta">Get started</a>
+      </div>
+      <button class="nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero container">
+      <div class="hero__badge reveal">
+        <span class="hero__badge-dot"></span>
+        Meridian 2.0 is live — unified inference across 41 regions
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <h1 class="hero__title reveal">
+        One cloud.<br/>
+        <span class="grad-text">Every intelligence.</span>
+      </h1>
+      <p class="hero__sub reveal">
+        Meridian unifies compute, data, and frontier AI into a single platform —
+        engineered jointly by the teams behind the world's largest clouds, and run
+        at planet scale so yours doesn't have to be.
+      </p>
+      <div class="hero__cta reveal">
+        <a class="btn btn--primary btn--lg" href="#cta">Start building free</a>
+        <a class="btn btn--outline btn--lg" href="#product">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5z" fill="currentColor"/></svg>
+          Watch the keynote
+        </a>
+      </div>
+      <p class="hero__note reveal">Free tier forever · No credit card · Deploy in 90 seconds</p>
+
+      <!-- Mock product window -->
+      <div class="hero__window reveal" id="hero-window">
+        <div class="window">
+          <div class="window__bar">
+            <div class="window__dots"><span></span><span></span><span></span></div>
+            <div class="window__url">
+              <svg width="11" height="11" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2" stroke="currentColor" stroke-width="2"/><path d="M8 11V8a4 4 0 118 0v3" stroke="currentColor" stroke-width="2"/></svg>
+              console.meridian.dev
+            </div>
+            <div class="window__bar-spacer"></div>
+          </div>
+          <div class="window__body">
+            <aside class="window__side">
+              <div class="window__side-item window__side-item--active">
+                <span class="window__side-icon" style="--c:#7c8cfb"></span>Overview
+              </div>
+              <div class="window__side-item"><span class="window__side-icon" style="--c:#67e8f9"></span>Inference</div>
+              <div class="window__side-item"><span class="window__side-icon" style="--c:#34d399"></span>Pipelines</div>
+              <div class="window__side-item"><span class="window__side-icon" style="--c:#fbbf24"></span>Storage</div>
+              <div class="window__side-item"><span class="window__side-icon" style="--c:#f472b6"></span>Observability</div>
+            </aside>
+            <div class="window__main">
+              <div class="window__row">
+                <div class="metric">
+                  <span class="metric__label">Requests / sec</span>
+                  <span class="metric__value">2.4M</span>
+                  <span class="metric__delta metric__delta--up">▲ 12.8%</span>
+                </div>
+                <div class="metric">
+                  <span class="metric__label">p99 latency</span>
+                  <span class="metric__value">38ms</span>
+                  <span class="metric__delta metric__delta--up">▼ 9ms</span>
+                </div>
+                <div class="metric">
+                  <span class="metric__label">Uptime (90d)</span>
+                  <span class="metric__value">100%</span>
+                  <span class="metric__delta">41 regions</span>
+                </div>
+              </div>
+              <div class="chart" aria-hidden="true">
+                <svg viewBox="0 0 600 160" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="chart-fill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0" stop-color="#7c8cfb" stop-opacity="0.35"/>
+                      <stop offset="1" stop-color="#7c8cfb" stop-opacity="0"/>
+                    </linearGradient>
+                    <linearGradient id="chart-stroke" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0" stop-color="#7c8cfb"/><stop offset="1" stop-color="#67e8f9"/>
+                    </linearGradient>
+                  </defs>
+                  <path class="chart__area" d="M0,120 C60,110 90,70 150,75 C210,80 240,40 300,48 C360,56 390,90 450,60 C510,30 540,38 600,22 L600,160 L0,160 Z" fill="url(#chart-fill)"/>
+                  <path class="chart__line" d="M0,120 C60,110 90,70 150,75 C210,80 240,40 300,48 C360,56 390,90 450,60 C510,30 540,38 600,22" fill="none" stroke="url(#chart-stroke)" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div class="chart__pulse"></div>
+              </div>
+              <div class="window__log">
+                <div class="log-line"><span class="log-time">14:02:11</span><span class="log-ok">✓</span> deploy <span class="log-em">api-gateway@9f31c</span> → 41 regions <span class="log-dim">(2.1s)</span></div>
+                <div class="log-line"><span class="log-time">14:02:09</span><span class="log-ok">✓</span> autoscale <span class="log-em">inference-pool</span> 128 → 512 nodes</div>
+                <div class="log-line"><span class="log-time">14:02:04</span><span class="log-ok">✓</span> model <span class="log-em">atlas-70b</span> warm in <span class="log-dim">us-east, eu-west, ap-south</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero__window-glow" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ============ LOGOS ============ -->
+    <section class="logos">
+      <p class="logos__label reveal">Trusted in production by teams at</p>
+      <div class="logos__marquee" aria-hidden="true">
+        <div class="logos__track">
+          <span>Vertex Labs</span><span>Northwind</span><span>Hexagonal</span><span>Photon</span>
+          <span>Arcline</span><span>Datawheel</span><span>Solstice</span><span>Kepler &amp; Co</span>
+          <span>Vertex Labs</span><span>Northwind</span><span>Hexagonal</span><span>Photon</span>
+          <span>Arcline</span><span>Datawheel</span><span>Solstice</span><span>Kepler &amp; Co</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats container">
+      <div class="stats__grid">
+        <div class="stat reveal">
+          <span class="stat__value"><span class="count" data-target="99.999" data-decimals="3">0</span>%</span>
+          <span class="stat__label">Fleet-wide availability</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__value"><span class="count" data-target="41">0</span></span>
+          <span class="stat__label">Regions, six continents</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__value"><span class="count" data-target="12" data-suffix="B">0</span></span>
+          <span class="stat__label">Inferences served daily</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat__value">&lt;<span class="count" data-target="40">0</span>ms</span>
+          <span class="stat__label">Global p99 latency</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENTO FEATURES ============ -->
+    <section class="platform container" id="platform">
+      <div class="section-head reveal">
+        <span class="eyebrow">The platform</span>
+        <h2>Everything your stack needs.<br/><span class="grad-text">Nothing it doesn't.</span></h2>
+        <p>Three clouds' worth of infrastructure, distilled into one coherent surface — one API, one console, one bill.</p>
+      </div>
+
+      <div class="bento">
+        <article class="bento__card bento__card--wide reveal">
+          <div class="bento__viz bento__viz--globe" aria-hidden="true">
+            <div class="orbit orbit--1"><span></span></div>
+            <div class="orbit orbit--2"><span></span></div>
+            <div class="orbit orbit--3"><span></span></div>
+            <div class="orbit__core"></div>
+          </div>
+          <h3>Planet-scale by default</h3>
+          <p>Every deployment is multi-region from the first request. Traffic routes to the nearest healthy edge automatically — no replication config, no failover runbooks.</p>
+        </article>
+
+        <article class="bento__card reveal">
+          <div class="bento__viz" aria-hidden="true">
+            <div class="typer"><code id="typer-code"></code><span class="typer__caret"></span></div>
+          </div>
+          <h3>One API for every model</h3>
+          <p>Frontier, open-weight, or your own fine-tunes — swap models with one line, never an architecture rewrite.</p>
+        </article>
+
+        <article class="bento__card reveal">
+          <div class="bento__viz bento__viz--shield" aria-hidden="true">
+            <svg viewBox="0 0 64 64" width="72" height="72" fill="none">
+              <path d="M32 6l20 8v14c0 13.5-8.5 24.5-20 30C20.5 52.5 12 41.5 12 28V14l20-8z" stroke="url(#logo-g)" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M23 31.5l6.5 6.5L42 25" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Zero-trust, zero effort</h3>
+          <p>SOC 2 Type II, ISO 27001, HIPAA, and FedRAMP High — inherited by every workload, audited continuously.</p>
+        </article>
+
+        <article class="bento__card reveal">
+          <div class="bento__viz bento__viz--bars" aria-hidden="true">
+            <span style="--h:42%"></span><span style="--h:68%"></span><span style="--h:54%"></span>
+            <span style="--h:88%"></span><span style="--h:72%"></span><span style="--h:96%"></span>
+          </div>
+          <h3>Pay for outcomes</h3>
+          <p>Per-millisecond metering with hard budget caps. Idle costs nothing; scale costs exactly what it serves.</p>
+        </article>
+
+        <article class="bento__card bento__card--wide reveal">
+          <div class="bento__viz bento__viz--pipeline" aria-hidden="true">
+            <div class="pipe">
+              <span class="pipe__node">Ingest</span>
+              <span class="pipe__flow"></span>
+              <span class="pipe__node">Transform</span>
+              <span class="pipe__flow"></span>
+              <span class="pipe__node">Train</span>
+              <span class="pipe__flow"></span>
+              <span class="pipe__node pipe__node--hot">Serve</span>
+            </div>
+          </div>
+          <h3>Data to deployment, one pipeline</h3>
+          <p>Stream petabytes in, version every transform, and promote models to production with a single merge. Lineage is tracked end-to-end, so every prediction is explainable to the byte.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCT / CODE ============ -->
+    <section class="product container" id="product">
+      <div class="product__grid">
+        <div class="product__copy reveal">
+          <span class="eyebrow">For developers</span>
+          <h2>Ship in minutes.<br/><span class="grad-text">Scale for decades.</span></h2>
+          <p>The Meridian CLI and SDKs speak your stack's language. Deploy from any repo, any framework, any runtime — and get streaming inference, vector search, and global storage out of the box.</p>
+          <ul class="checklist">
+            <li>First-class SDKs for TypeScript, Python, Go, Rust, and Java</li>
+            <li>Git-native deploys with instant preview environments</li>
+            <li>Built-in eval suites and canary rollouts for every model change</li>
+            <li>OpenTelemetry tracing across inference, data, and edge</li>
+          </ul>
+          <a class="btn btn--outline" href="#docs-cta">Read the docs
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <div class="product__code reveal">
+          <div class="code">
+            <div class="code__bar">
+              <span class="code__tab code__tab--active">deploy.ts</span>
+              <span class="code__tab">pipeline.py</span>
+              <span class="code__copy-hint">⌘C</span>
+            </div>
+            <pre class="code__body"><code><span class="tok-kw">import</span> { meridian } <span class="tok-kw">from</span> <span class="tok-str">"@meridian/sdk"</span>;
+
+<span class="tok-kw">const</span> app = meridian.<span class="tok-fn">app</span>(<span class="tok-str">"acme-search"</span>);
+
+<span class="tok-cm">// Frontier inference, globally warm</span>
+<span class="tok-kw">const</span> answer = <span class="tok-kw">await</span> app.<span class="tok-fn">infer</span>({
+  model: <span class="tok-str">"atlas-70b"</span>,
+  stream: <span class="tok-lit">true</span>,
+  input: query,
+});
+
+<span class="tok-cm">// One line. 41 regions. Zero YAML.</span>
+<span class="tok-kw">await</span> app.<span class="tok-fn">deploy</span>({ regions: <span class="tok-str">"auto"</span> });</code></pre>
+            <div class="code__status">
+              <span class="code__status-dot"></span> Deployed to production · 41 regions · 1.9s
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="quotes" id="customers">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Customers</span>
+          <h2>Loved by teams who<br/><span class="grad-text">can't afford downtime.</span></h2>
+        </div>
+      </div>
+      <div class="quotes__rail-wrap">
+        <div class="quotes__rail" id="quotes-rail">
+          <figure class="quote">
+            <blockquote>“We collapsed three vendor contracts and four internal platforms into Meridian. Our infra team went from firefighting to feature work in a quarter.”</blockquote>
+            <figcaption><span class="quote__avatar" style="--a:#7c8cfb">AK</span><span><strong>Amara Kente</strong><em>VP Engineering, Northwind</em></span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“The eval-gated rollouts saved us. A regression that would've shipped silently got caught at canary — in front of 0.5% of traffic instead of all of it.”</blockquote>
+            <figcaption><span class="quote__avatar" style="--a:#67e8f9">DR</span><span><strong>Diego Reyes</strong><em>Head of ML, Photon</em></span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“p99 went from 240ms to 41ms the week we migrated. We didn't change a line of model code — Meridian just put it where our users are.”</blockquote>
+            <figcaption><span class="quote__avatar" style="--a:#34d399">SO</span><span><strong>Sade Okafor</strong><em>CTO, Datawheel</em></span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“Procurement signed in days. One platform with FedRAMP High inherited everywhere beats twelve point solutions with twelve audits.”</blockquote>
+            <figcaption><span class="quote__avatar" style="--a:#fbbf24">JM</span><span><strong>Jonas Meier</strong><em>CISO, Arcline</em></span></figcaption>
+          </figure>
+          <figure class="quote">
+            <blockquote>“It's the first cloud where the bill is legible. Per-millisecond metering means our unit economics are finally a spreadsheet, not a séance.”</blockquote>
+            <figcaption><span class="quote__avatar" style="--a:#f472b6">LP</span><span><strong>Lena Park</strong><em>CFO, Solstice</em></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="pricing container" id="pricing">
+      <div class="section-head reveal">
+        <span class="eyebrow">Pricing</span>
+        <h2>Start free. <span class="grad-text">Scale honestly.</span></h2>
+        <p>No seat math, no egress ambushes. Usage-based with hard caps you set yourself.</p>
+      </div>
+      <div class="pricing__grid">
+        <article class="plan reveal">
+          <h3>Hobby</h3>
+          <p class="plan__price"><span>$0</span>/forever</p>
+          <p class="plan__desc">For prototypes, side projects, and proving us wrong.</p>
+          <ul>
+            <li>1M inferences / month</li>
+            <li>3 regions, community support</li>
+            <li>10 GB global storage</li>
+            <li>Unlimited preview deploys</li>
+          </ul>
+          <a class="btn btn--outline btn--block" href="#cta">Start free</a>
+        </article>
+        <article class="plan plan--featured reveal">
+          <span class="plan__badge">Most popular</span>
+          <h3>Pro</h3>
+          <p class="plan__price"><span>$49</span>/mo + usage</p>
+          <p class="plan__desc">For production workloads that need to stay up.</p>
+          <ul>
+            <li>Everything in Hobby, plus:</li>
+            <li>All 41 regions, 99.99% SLA</li>
+            <li>Eval-gated canary rollouts</li>
+            <li>SSO, audit logs, budget caps</li>
+            <li>24/7 engineer-staffed support</li>
+          </ul>
+          <a class="btn btn--primary btn--block" href="#cta">Start 30-day trial</a>
+        </article>
+        <article class="plan reveal">
+          <h3>Enterprise</h3>
+          <p class="plan__price"><span>Custom</span></p>
+          <p class="plan__desc">For fleets, regulated industries, and nation-scale traffic.</p>
+          <ul>
+            <li>Everything in Pro, plus:</li>
+            <li>99.999% SLA, dedicated cells</li>
+            <li>FedRAMP High / HIPAA BAAs</li>
+            <li>Private model hosting &amp; VPC peering</li>
+            <li>Named engineering team</li>
+          </ul>
+          <a class="btn btn--outline btn--block" href="#cta">Talk to sales</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta container" id="cta">
+      <div class="cta__card reveal" id="docs-cta">
+        <div class="cta__glow" aria-hidden="true"></div>
+        <h2>The internet runs on shared standards.<br/><span class="grad-text">Now its intelligence does too.</span></h2>
+        <p>Join 40,000+ teams building on the unified intelligence cloud.</p>
+        <div class="cta__actions">
+          <a class="btn btn--primary btn--lg" href="#top">Start building free</a>
+          <a class="btn btn--outline btn--lg" href="#top">Book a demo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="nav__logo" href="#top">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <circle cx="16" cy="16" r="13" stroke="url(#logo-g)" stroke-width="2.5"/>
+            <circle cx="16" cy="16" r="5" fill="url(#logo-g)"/>
+          </svg>
+          <span>Meridian</span>
+        </a>
+        <p>The unified intelligence cloud.<br/>Built in the open. Run at planet scale.</p>
+        <p class="footer__status"><span class="footer__status-dot"></span> All systems operational</p>
+      </div>
+      <nav class="footer__col" aria-label="Platform">
+        <h4>Platform</h4>
+        <a href="#platform">Inference</a><a href="#platform">Pipelines</a>
+        <a href="#platform">Storage</a><a href="#platform">Edge network</a>
+      </nav>
+      <nav class="footer__col" aria-label="Company">
+        <h4>Company</h4>
+        <a href="#top">About</a><a href="#top">Careers</a>
+        <a href="#customers">Customers</a><a href="#top">Press</a>
+      </nav>
+      <nav class="footer__col" aria-label="Resources">
+        <h4>Resources</h4>
+        <a href="#docs-cta">Documentation</a><a href="#docs-cta">API reference</a>
+        <a href="#top">Status</a><a href="#top">Trust center</a>
+      </nav>
+    </div>
+    <div class="container footer__legal">
+      <span>© 2026 Meridian. A demonstration website — all products, companies, and quotes are fictional.</span>
+      <span>Privacy · Terms · Security</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
